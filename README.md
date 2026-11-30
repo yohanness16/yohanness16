@@ -1,226 +1,72 @@
 <div align="center">
-<!-- Animated Gradient Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6366f1&height=200&section=header&text=Hi%2C%20I'm%20Yohannes%20Desalegn&fontSize=50&fontColor=e2e8f0&animation=fadeIn&fontAlignY=35&desc=Electrical%20%26%20Computer%20Engineering%20Student%20%40%20AASTU&descSize=18&descAlignY=60&descAlign=50" />
-<!-- Dynamic Typing -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=2800&pause=800&color=8B5CF6&center=true&vCenter=true&width=900&lines=Building+at+the+intersection+of...;Software+%F0%9F%92%BB+%7C+Hardware+%F0%9F%94%8C+%7C+Security+%F0%9F%9B%A1%EF%B8%8F;Full+Stack+Developer+%2B+Embedded+Systems;Security+by+Design+%F0%9F%94%90;Always+learning%2C+always+building+%F0%9F%9A%80" alt="Typing SVG" />
 
-<!-- Animated Status Badges -->
+# Yohannes Desalegn
+
+**Datacenter Engineer · Backend, Cloud & DevOps · Security**
+
+Building resilient backend architectures, Linux infrastructure, and zero-trust web systems in Addis Ababa, Ethiopia.
+
 <p>
-  <img src="https://img.shields.io/badge/🎓-Student-6366F1?style=for-the-badge&logoColor=white&labelColor=0f172a&logo=devdotto" />
-  <img src="https://img.shields.io/badge/🔥-Full%20Stack%20%2B%20Embedded-E76F51?style=for-the-badge&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/🛡️-Security%20By%20Design-D00000?style=for-the-badge&labelColor=0f172a" />
-</p>
-<!-- University & Location -->
-<p>
-  <img src="https://img.shields.io/badge/🏛️-AASTU%20%7C%20Electrical%20%26%20Computer%20Engineering-06b6d4?style=for-the-badge&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/📍-Addis%20Ababa%2C%20Ethiopia-10b981?style=for-the-badge&labelColor=0f172a" />
- 
-</p>
-<!-- Profile Metrics -->
-<p>
-  <img src="https://komarev.com/ghpvc/?username=yohanness16&style=for-the-badge&color=6366f1&label=👀+Profile+Views" />
-  &nbsp;
-  <a href="https://github.com/yohanness16?tab=followers">
-    <img src="https://img.shields.io/github/followers/yohanness16?style=for-the-badge&logo=GitHub&color=8b5cf6&label=⭐+Followers&labelColor=0f172a" />
+  <a href="https://yohanness.me">
+    <img src="https://img.shields.io/badge/Portfolio-yohanness.me-0f172a?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  &nbsp;
-  <img src="https://img.shields.io/github/stars/yohanness16?style=for-the-badge&logo=GitHub&color=f59e0b&label=✨+Stars&labelColor=0f172a" />
+  <a href="https://linkedin.com/in/yohannes-desalegn">
+    <img src="https://img.shields.io/badge/LinkedIn-Yohannes%20Desalegn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:yohanness1621@gmail.com">
+    <img src="https://img.shields.io/badge/Email-yohanness1621%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/yohanness16?tab=followers">
+    <img src="https://img.shields.io/github/followers/yohanness16?style=flat-square&logo=github&color=6366f1&label=Followers" alt="GitHub Followers" />
+  </a>
 </p>
+
 </div>
 
-<!-- 3D Contribution Snake with Glow Effect -->
+---
+
+### Featured Projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[Kolo Games](https://kologames.et)** | Browser arcade PaaS and economy ledger with 80+ REST/WebSocket endpoints, anti-cheat heuristics, and a unified game SDK. | `Rust` `Axum` `WebSockets` `PostgreSQL` |
+| **[inMoment](https://inmoment.et)** | Offline-first QR event media-sharing platform featuring IndexedDB upload queues, client-side compression, and live slideshows. | `TypeScript` `Next.js` `Cloudflare R2` |
+| **[micro-sec-audit](https://github.com/yohanness16)** | Zero-backend npm CLI security scanner combining SCA, SAST, secret detection, and interactive HTML audit reports. | `Node.js` `TypeScript` `AST` `Security` |
+| **[NovaTools](https://novatools.toolboxs.tech)** | 100% client-side browser utility suite for PDF, image, video, diagram, and text-to-speech processing with zero server uploads. | `Astro` `WebAssembly` `TypeScript` |
+| **[BirrVerify](https://github.com/yohanness16)** | Offline-first Android payment verification app for merchants using QR lookup, on-device OCR, and SMS cross-checking. | `Kotlin` `Jetpack Compose` `ML Kit` `SQLite` |
+
+---
+
+### Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=rust,ts,python,cs,c,zig,bash,linux,docker,nginx,postgres,redis,kafka,nextjs,react,astro,kotlin,cloudflare,azure,terraform,git,githubactions&perline=11&theme=dark" alt="Tech Stack" />
+</div>
+
+<br>
+
+- **Systems & Backend:** Rust (Axum, Tokio), TypeScript (Hono, Node.js), Python (FastAPI), C# (.NET Core), C, Zig
+- **Infrastructure & Cloud:** Linux (RHEL, Parrot OS), VMware vSphere, Docker, Nginx, Cloudflare (R2, CDN), Azure, Terraform, GitHub Actions
+- **Data & Messaging:** PostgreSQL (PostGIS), Redis, Kafka, SQLite, Supabase
+- **Frontend & Mobile:** Next.js, React, Astro, Tailwind CSS, Kotlin, React Native (Expo)
+- **Security & Observability:** Burp Suite, Wireshark, Nmap, Grafana, OS Hardening, SAST/SCA
+
+---
+
+### Activity & Contributions
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yohanness16/yohanness16/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yohanness16/yohanness16/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/yohanness16/yohanness16/output/github-contribution-grid-snake.svg" width="100%" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/yohanness16/yohanness16/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
-</div>
 
----
+  <br><br>
 
-## ⚙️ Tech Arsenal
+  <img src="https://streak-stats.demolab.com?user=yohanness16&theme=tokyonight&hide_border=true&background=0d1117&stroke=30363d&ring=6366f1&fire=8b5cf6&currStreakNum=e2e8f0&sideNums=e2e8f0&currStreakLabel=94a3b8&sideLabels=94a3b8&dates=64748b" alt="GitHub Streak" />
 
-<details open>
-<summary><b>🚀 Languages</b></summary>
-<br>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,c,rust,go,java,cpp,html,css,bash&perline=8&theme=dark" />
-</p>
-</details>
-<details open>
-<summary><b>⚡ Frontend</b></summary>
-<br>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&perline=6&theme=dark" />
-</p>
-</details>
-<details open>
-<summary><b>🔧 Backend</b></summary>
-<br>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi&perline=6&theme=dark" />
-</p>
-</details>
-<details>
-<summary><b>📱 Mobile</b></summary>
-<br>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=reactnative,kotlin&perline=6&theme=dark" />
-</p>
-</details>
-<details>
-<summary><b>🗄️ Databases</b></summary>
-<br>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite&perline=6&theme=dark" />
-</p>
-</details>
-<details>
-<summary><b>🧠 ML & Data</b></summary>
-<br>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn&perline=6&theme=dark" /><br><br>
-  <img src="https://img.shields.io/badge/NumPy-4DABCF?style=for-the-badge&logo=numpy&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Matplotlib-E7E8EC?style=for-the-badge&logo=python&logoColor=black&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white&labelColor=0f172a" />
-</p>
-</details>
-<details>
-<summary><b>🔌 Embedded & IoT</b></summary>
-<br>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi&perline=6&theme=dark" /><br><br>
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white&labelColor=0f172a" />
-</p>
-</details>
-<details>
-<summary><b>🛡️ Security Tools</b></summary>
-<br>
-<p align="center">
-  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Wireshark-326CE5?style=for-the-badge&logo=wireshark&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Nmap-7852A2?style=for-the-badge&logo=nmap&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Metasploit-104E8B?style=for-the-badge&logo=metasploit&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white&labelColor=0f172a" />
-</p>
-</details>
-<details>
-<summary><b>🛠️ DevOps & Tools</b></summary>
-<br>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,linux,nginx,figma,vscode,idea&perline=9&theme=dark" /><br><br>
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white&labelColor=0f172a" />
-</p>
-</details>
+  <br><br>
 
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-<!-- Stats Grid -->
-<table width="100%">
-  <tr>
-    <td width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=yohanness16&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0f172a&title_color=6366f1&text_color=e2e8f0&icon_color=8b5cf6&border_radius=20&include_all_commits=true" width="100%" />
-    </td>
-    <td width="50%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yohanness16&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=6366f1&text_color=e2e8f0&border_radius=20&langs_count=10" width="100%" />
-    </td>
-  </tr>
-</table>
-<!-- Streak & Activity -->
-<table width="100%">
-  <tr>
-    <td width="50%">
-      <img src="https://streak-stats.demolab.com?user=yohanness16&theme=tokyonight&hide_border=true&background=0f172a&stroke=6366f1&ring=8b5cf6&fire=e76f51&currStreakNum=6366f1&sideNums=8b5cf6&currStreakLabel=e2e8f0&sideLabels=e2e8f0&dates=64748b&border_radius=20" width="100%" />
-    </td>
-    <td width="50%">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yohanness16&theme=tokyonight" width="100%" />
-    </td>
-  </tr>
-</table>
-<!-- Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yohanness16&theme=tokyo-night&hide_border=true&bg_color=0f172a&color=6366f1&line=8b5cf6&point=e76f51&area=true&area_color=6366f1" width="100%" />
-</div>
-
----
-
-## 🏆 Highlights
-
-<div align="center">
-
-| 📦 Repositories | 👥 Network | 🔥 Streak | 🎯 Focus |
-|:-:|:-:|:-:|:-:|
-| 19 Public Repos | Growing Community | Active Daily | Full Stack + Embedded |
-
-</div>
-
----
-
-## 🔭 Currently Exploring
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://img.shields.io/badge/🔥-Deep%20Learning%20Architectures-FF6F00?style=for-the-badge&labelColor=0f172a" /><br>
-      <sub>Neural Networks • CNNs • RNNs • Transformers</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="https://img.shields.io/badge/☁️-Cloud--Native%20Microservices-2496ED?style=for-the-badge&labelColor=0f172a" /><br>
-      <sub>Kubernetes • Docker Orchestration • Scalable Systems</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://img.shields.io/badge/🛡️-Secure%20Boot%20%26%20HW%20Security-D00000?style=for-the-badge&labelColor=0f172a" /><br>
-      <sub>Firmware Security • TPM • Hardware Protection</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="https://img.shields.io/badge/🌐-Protocol--Level%20Security-009688?style=for-the-badge&labelColor=0f172a" /><br>
-      <sub>Network Protocols • Encryption • Secure Communications</sub>
-    </td>
-  </tr>
-</table>
-</div>
-
----
-
-## 📬 Connect With Me
-
-<div align="center">
-<!-- Social Cards -->
-<a href="mailto:yohanness1621@gmail.com">
-  <img src="https://img.shields.io/badge/📧-yohanness1621@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f172a" />
-</a>
-<br><br>
-<a href="https://linkedin.com/in/yohannes-desalegn">
-  <img src="https://img.shields.io/badge/💼-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f172a" />
-</a>
-&nbsp;
-<a href="https://twitter.com/yohannesdev">
-  <img src="https://img.shields.io/badge/🐦-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&labelColor=0f172a" />
-</a>
-&nbsp;
-<a href="https://github.com/yohanness16">
-  <img src="https://img.shields.io/badge/⭐-GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" />
-</a>
-</div>
-
-<div align="center">
-<!-- Dynamic Quote -->
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Engineers%20are%20not%20just%20builders%20--%20we%20are%20translators%20between%20human%20needs%20and%20technical%20possibility.&author=Yohannes%20Desalegn" width="80%" />
-
-<!-- Animated Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6366f1&height=150&section=footer&text=Thanks%20for%20visiting!%20%F0%9F%9A%80&fontSize=30&fontColor=e2e8f0&animation=twinkling&fontAlignY=75" width="100%" />
-
-<!-- Made With Love -->
-<img src="https://img.shields.io/badge/Made%20with-❤️%20%26%20☕-6366f1?style=for-the-badge&labelColor=0f172a" />
-<img src="https://img.shields.io/badge/Powered%20by-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=0f172a" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yohanness16&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=94a3b8&line=6366f1&point=8b5cf6&area=true&area_color=6366f1" width="100%" alt="Activity Graph" />
 </div>
