@@ -63,14 +63,18 @@ Building resilient backend architectures, Linux infrastructure, and zero-trust w
 
 <div align="center">
 
-| Rank | Language | Primary Repos | Share | Usage |
+| Rank | Language | Code Size | Share | Usage |
 | :---: | :--- | :---: | :---: | :--- |
-| 1 | **TypeScript** | 21 | 45.7% | `█████████░░░░░░░░░░░` |
-| 2 | **Python** | 7 | 15.2% | `███░░░░░░░░░░░░░░░░░` |
-| 3 (tied) | **Rust** | 5 | 10.9% | `██░░░░░░░░░░░░░░░░░░` |
-| 3 (tied) | **JavaScript** | 5 | 10.9% | `██░░░░░░░░░░░░░░░░░░` |
+| 1 | **TypeScript** | 7.29 MB | 44.2% | `█████████░░░░░░░░░░░` |
+| 2 | **Rust** | 2.32 MB | 14.1% | `███░░░░░░░░░░░░░░░░░` |
+| 3 | **JavaScript** | 1.78 MB | 10.8% | `██░░░░░░░░░░░░░░░░░░` |
+| 4 | **Python** | 1.36 MB | 8.3% | `██░░░░░░░░░░░░░░░░░░` |
+| 5 | **HTML** | 0.84 MB | 5.1% | `█░░░░░░░░░░░░░░░░░░░` |
+| 6 | **C#** | 0.68 MB | 4.1% | `█░░░░░░░░░░░░░░░░░░░` |
+| 7 | **Jupyter Notebook** | 0.53 MB | 3.2% | `█░░░░░░░░░░░░░░░░░░░` |
+| 8 | **Kotlin** | 0.44 MB | 2.7% | `█░░░░░░░░░░░░░░░░░░░` |
 
-<sub>Primary language across 46 owned non-fork repositories with detected code (Dec 2026); 1 repo each for Dart, Kotlin, Vue, C, Assembly, HTML, CSS, and Jupyter Notebook. The live card above reflects public repo bytes only.</sub>
+<sub>Code volume across 51 owned non-fork repositories, including private and active branches (Dec 2026). The live card above reflects public default branches only.</sub>
 
 </div>
 
