@@ -63,18 +63,14 @@ Building resilient backend architectures, Linux infrastructure, and zero-trust w
 
 <div align="center">
 
-| Language | Share (Bytes) | Repos | Usage |
-| :--- | :---: | :---: | :--- |
-| **TypeScript** | 45.8% | 17 | `█████████░░░░░░░░░░░` |
-| **JavaScript** | 18.8% | 19 | `████░░░░░░░░░░░░░░░░` |
-| **Python** | 7.7% | 6 | `██░░░░░░░░░░░░░░░░░░` |
-| **C#** | 7.6% | 1 | `██░░░░░░░░░░░░░░░░░░` |
-| **Jupyter Notebook** | 6.0% | 2 | `█░░░░░░░░░░░░░░░░░░░` |
-| **HTML** | 4.9% | 7 | `█░░░░░░░░░░░░░░░░░░░` |
-| **Rust** | 3.0% | 3 | `█░░░░░░░░░░░░░░░░░░░` |
-| **Astro** | 2.5% | 2 | `█░░░░░░░░░░░░░░░░░░░` |
+| Rank | Language | Primary Repos | Share | Usage |
+| :---: | :--- | :---: | :---: | :--- |
+| 1 | **TypeScript** | 21 | 45.7% | `█████████░░░░░░░░░░░` |
+| 2 | **Python** | 7 | 15.2% | `███░░░░░░░░░░░░░░░░░` |
+| 3 (tied) | **Rust** | 5 | 10.9% | `██░░░░░░░░░░░░░░░░░░` |
+| 3 (tied) | **JavaScript** | 5 | 10.9% | `██░░░░░░░░░░░░░░░░░░` |
 
-<sub>Snapshot across 35 owned public non-fork repositories (Dec 2026); the card above updates automatically.</sub>
+<sub>Primary language across 46 owned non-fork repositories with detected code (Dec 2026); 1 repo each for Dart, Kotlin, Vue, C, Assembly, HTML, CSS, and Jupyter Notebook. The live card above reflects public repo bytes only.</sub>
 
 </div>
 
