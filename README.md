@@ -53,6 +53,33 @@ Building resilient backend architectures, Linux infrastructure, and zero-trust w
 
 ---
 
+### Mostly Used Languages
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yohanness16&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=e2e8f0&text_color=94a3b8&exclude_repo=yohanness16" alt="Top Languages" height="175" />
+</div>
+
+<br>
+
+<div align="center">
+
+| Language | Share (Bytes) | Repos | Usage |
+| :--- | :---: | :---: | :--- |
+| **TypeScript** | 45.8% | 17 | `█████████░░░░░░░░░░░` |
+| **JavaScript** | 18.8% | 19 | `████░░░░░░░░░░░░░░░░` |
+| **Python** | 7.7% | 6 | `██░░░░░░░░░░░░░░░░░░` |
+| **C#** | 7.6% | 1 | `██░░░░░░░░░░░░░░░░░░` |
+| **Jupyter Notebook** | 6.0% | 2 | `█░░░░░░░░░░░░░░░░░░░` |
+| **HTML** | 4.9% | 7 | `█░░░░░░░░░░░░░░░░░░░` |
+| **Rust** | 3.0% | 3 | `█░░░░░░░░░░░░░░░░░░░` |
+| **Astro** | 2.5% | 2 | `█░░░░░░░░░░░░░░░░░░░` |
+
+<sub>Snapshot across 35 owned public non-fork repositories (Dec 2026); the card above updates automatically.</sub>
+
+</div>
+
+---
+
 ### Activity & Contributions
 
 <div align="center">
